@@ -79,3 +79,42 @@ Infectious, and Inflammatory.
 Several extracted labels may map to the same normalized label.
 Consequently, extracted and mapped counts represent distinct labels
 at their respective workflow stages.
+
+## Example Mappings
+
+The following table presents example correspondences between
+paper-reported labels, author-provided dataset annotations,
+TCellAlign normalized labels, and Cell Ontology (CL) terms.
+
+| Paper label | Dataset annotation | Mapped label | Cell Ontology label | CL ID |
+|---|---|---|---|---|
+| naïve/central memory CD4+ T cells (CCR7/c0) | `T_cells_c0_CD4+_CCR7` | `CD4+ TS` | CD4-positive, alpha-beta T cell | CL:0000624 |
+| Th1 CD4 effector memory T cells (IL7R/c1) | `T_cells_c1_CD4+_IL7R` | `CD4+ TH1DM` | CD4-positive, alpha-beta T cell | CL:0000624 |
+| FOXP3+ regulatory T cells (FOXP3/c2) | `T_cells_c2_CD4+_T-regs_FOXP3` | `CD4 Treg` | CD4-positive, alpha-beta T cell | CL:0000624 |
+| T follicular helper cells (CXCL13/c3) | `T_cells_c3_CD4+_Tfh_CXCL13` | `CD4 TFH` | CD4-positive, alpha-beta T cell | CL:0000624 |
+| Chemokine-expressing CD8+ T cells (ZFP36/c4) | `T_cells_c4_CD8+_ZFP36` | `CD8+ T` | CD8-positive, alpha-beta T cell | CL:0000625 |
+| Type I interferon signature T cells (IFIT1/c6) | `T_cells_c6_IFIT1` | `T` | CD8-positive, alpha-beta T cell | CL:0000625 |
+| PDCD1<sup>low</sup> CD8+ T cells expressing IFNG and TNF (IFNG/c7) | `T_cells_c7_CD8+_IFNG` | `CD8+ T` | CD8-positive, alpha-beta T cell | CL:0000625 |
+| Exhausted CD8 T cells (LAG3/c8) | `T_cells_c8_CD8+_LAG3` | `CD8+ TX` | CD8-positive, alpha-beta T cell | CL:0000625 |
+| NKT-like cells (FCGR3A/c10) | `T_cells_c10_NKT_cells_FCGR3A` | `NKT` | Mature NK T cell | CL:0000814 |
+| Proliferating T cells (MKI67/c11) | `T_cells_c11_MKI67` | `T` | T cell | CL:0000084 |
+
+## Stage 1 IE Evaluation Set
+
+The following table lists the seven papers used to evaluate
+paper-specific label and evidence extraction by the Information
+Extraction (IE) Agent against annotations from four independent
+domain experts.
+
+The final column indicates whether each paper is also included
+in the 44-study benchmark.
+
+| No. | Paper title | Venue | Year | In 44-study benchmark |
+|---|---|---|---:|---|
+| 1 | [A single-cell and spatially resolved atlas of human breast cancers](https://doi.org/10.1038/s41588-021-00911-1) | Nature Genetics | 2021 | Yes |
+| 2 | [Integrative single-cell multi-omics of CD19-CAR<sup>pos</sup> and CAR<sup>neg</sup> T cells suggest drivers of immunotherapy response in B-cell neoplasias](https://doi.org/10.1101/2024.01.23.576878) | bioRxiv | 2024 | No |
+| 3 | [Pan-cancer T cell atlas links a cellular stress response state to immunotherapy resistance](https://doi.org/10.1038/s41591-023-02371-y) | Nature Medicine | 2023 | No |
+| 4 | [Follicular Lymphoma Microenvironment Characteristics Associated with Tumor Cell Mutations and MHC Class II Expression](https://doi.org/10.1158/2643-3230.BCD-21-0075) | Blood Cancer Discovery | 2022 | Yes |
+| 5 | [Single-cell transcriptomic analysis of gingivo-buccal oral cancer reveals two dominant cellular programs](https://doi.org/10.1111/cas.15979) | Cancer Science | 2023 | No |
+| 6 | [Ovarian cancer mutational processes drive site-specific immune evasion](https://doi.org/10.1038/s41586-022-05496-1) | Nature | 2022 | Yes |
+| 7 | [Stromal cell diversity associated with immune evasion in human triple-negative breast cancer](https://doi.org/10.15252/embj.2019104063) | The EMBO Journal | 2020 | Yes |
